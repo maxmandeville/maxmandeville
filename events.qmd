@@ -1,0 +1,29 @@
+---
+title: "Event Portfolio"
+---
+
+<div class="section-label">
+01 / EVENT PORTFOLIO
+</div>
+
+# Bringing complex events to life.
+
+A selection of conferences, university programs, and special events, highlighting the planning, coordination, and operational work behind successful experiences.
+
+<hr>
+
+<div class="section-label">
+02 / SELECTED EVENTS
+</div>
+
+## Coming soon.
+
+This portfolio will feature selected event projects, with an emphasis on event strategy, operational planning, campus partnerships, logistics, and execution.
+
+<hr>
+
+<div class="section-label">
+03 / CONNECT
+</div>
+
+[Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)

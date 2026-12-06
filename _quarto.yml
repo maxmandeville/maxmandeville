@@ -1,0 +1,36 @@
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Max Mandeville"
+  description: "Operations, Data, and Public Policy"
+
+  navbar:
+    background: "#FFFFFF"
+    foreground: "#222222"
+    title: "Max Mandeville"
+    left:
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Experience"
+        href: experience.qmd
+    right:
+      - icon: github
+        href: https://github.com/maxmandeville
+      - icon: linkedin
+        href: https://www.linkedin.com/in/maxmandeville/
+
+  page-footer:
+    center: "© 2026 Max Mandeville"
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+
+execute:
+  freeze: auto

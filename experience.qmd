@@ -1,0 +1,86 @@
+---
+title: "Experience"
+description: "Higher education event operations, enterprise systems, and institutional leadership at Cornell University."
+---
+
+::: {.section-label}
+01 / PROFESSIONAL EXPERIENCE
+:::
+
+# Operations, strategy, and institutional leadership.
+
+My work focuses on the systems, people, and processes that make complex university programs and events possible. I bring more than a decade of experience delivering large-scale university and hospitality events, and I am now pursuing an M.S. in Data Science for Public Policy to bring data-driven decision-making to event and operations management.
+
+[Download my resume (PDF)](Mandeville_Resume_2026.pdf){.btn .btn-outline-primary}
+
+<hr>
+
+## Cornell University
+
+**Senior Conference and Event Planner**  
+*Conference & Event Services · May 2022 – Present*
+
+Lead the planning and operational delivery of conferences and special events, balancing client needs, institutional requirements, financial performance, and the coordination of campus resources.
+
+### Revenue and operations
+
+- Lead 25–50 conferences and special events annually, overseeing \$4 million in revenue, including contract negotiation, budgeting, and financial reconciliation
+- Directed the keynote and awards ceremony for the Science Olympiad National Tournament, managing logistics for 5,000+ attendees
+- Developed a wedding planning process that opened a new market segment, drove alumni engagement, and generated over \$100,000 in new annual revenue
+
+### Systems and process
+
+- Led the division-wide implementation of Asana, establishing standardized project management workflows across departments
+- Directed the design and deployment of a custom event app for 300+ volunteers, from creation through real-time content updates
+- Designed new inquiry, contracting, and administrative fee systems that improved efficiency and client clarity
+
+### Leadership and cross-unit work
+
+- Supervise and mentor a team of 40 student employees; digitized the staff training curriculum, saving 200 staff-hours annually
+- Co-chair the Student and Campus Life Data Stewardship Group and serve on the Assessment Advisory Board (Discovery and Accountability subcommittee)
+- Contribute to division-wide initiatives spanning Housing, Dining, the Cornell Store, and Conference and Event Services
+
+**Conference and Event Planner**  
+*Conference & Event Services · January 2019 – May 2022*
+
+Managed conference and event programs from initial inquiry through final billing, coordinating housing, dining, facilities, technology, staffing, and other campus services.
+
+Earlier, as Event Manager with Cornell Catering (2014–2018), I managed event operations for up to 2,000 guests and a team of 120 staff.
+
+**Platforms:** Cvent · Asana · StarRez · 25Live · Qualtrics · Workday
+
+<hr>
+
+::: {.section-label}
+02 / EDUCATION
+:::
+
+## Cornell University
+
+**Master of Science, Data Science for Public Policy**  
+*Brooks School of Public Policy · In progress, expected Spring 2028*
+
+**Bachelor of Arts, Sociology**  
+*College of Arts & Sciences*
+
+<hr>
+
+::: {.section-label}
+03 / PROFESSIONAL AND COMMUNITY ENGAGEMENT
+:::
+
+## Association of Collegiate Conference and Events Directors–International (ACCED-I)
+
+**Region 5 Director**
+
+Contribute to professional engagement and regional leadership within the higher education conference and events community.
+
+Outside work, I serve as President of the Garrett Mandeville Dutch Reformed Cemetery Board and volunteer at Taste of the Finger Lakes.
+
+<hr>
+
+::: {.section-label}
+04 / CONNECT
+:::
+
+[Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)

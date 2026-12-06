@@ -1,0 +1,89 @@
+---
+title: ""
+---
+
+::: {.hero}
+::: {.hero-layout}
+
+::: {.hero-copy}
+<div class="hero-label">01 / PROFESSIONAL PROFILE</div>
+
+# Better Systems: Operations, Data & Policy
+
+<div class="hero-intro">
+
+I work at the intersection of institutional operations, technology, and data-driven decision-making.
+
+Currently pursuing an M.S. in Data Science for Public Policy at Cornell University's Brooks School of Public Policy.
+
+</div>
+:::
+
+::: {.headshot}
+![](images/color headshot.jpg){fig-alt="Professional headshot"}
+:::
+
+:::
+:::
+
+<div class="section-label" style="margin-top: 6rem;">02 / BACKGROUND</div>
+
+## Professional experience meets analytical inquiry.
+
+My professional experience is rooted in higher education administration, where I work across event operations, enterprise systems, student experience, and institutional initiatives.
+
+Alongside my professional work, I am developing applied skills in data science, statistical analysis, and machine learning. My interests include institutional research, data governance, public policy, and the ways technology shapes organizational behavior and decision-making.
+
+<hr>
+
+<div class="section-label">03 / SELECTED WORK</div>
+
+## Areas of work.
+
+A collection of academic, analytical, and professional work spanning data, institutional operations, and event leadership.
+
+::: {.project-grid}
+
+::: {.project-card}
+### Data & Statistical Analysis
+
+Government and institutional datasets, statistical modeling, data visualization, and enterprise data governance.
+
+[Explore projects →](projects.qmd)
+:::
+
+::: {.project-card}
+### Institutional Operations
+
+Enterprise systems, operational strategy, process improvement, project management, and organizational effectiveness.
+
+[Explore experience →](experience.qmd)
+:::
+
+::: {.project-card}
+### Event Portfolio
+
+Selected conferences, university programs, and special events, highlighting the planning, coordination, and operational delivery behind them.
+
+[Explore event portfolio →](events.qmd)
+:::
+
+::: {.project-card}
+### Presentations
+
+Academic and professional presentations, conference contributions, policy briefings, and research communication.
+
+[Explore presentations →](presentations.qmd)
+:::
+
+:::
+
+<hr>
+
+<div class="section-label">04 / CONTACT</div>
+
+## Get in touch.
+
+For professional inquiries, collaboration, or conversation.
+
+[Email](mailto:max.mandeville@cornell.edu) · [LinkedIn](https://www.linkedin.com/in/maxmandeville/) · [GitHub](https://github.com/maxmandeville)
